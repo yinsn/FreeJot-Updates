@@ -6,13 +6,13 @@ Agent 安装主页：https://yinsn.github.io/FreeJot-Updates/
 
 ## 新 Mac 首次安装
 
-先读 [完整安装指南](https://yinsn.github.io/FreeJot-Updates/INSTALL.md) 或 [网页版](https://yinsn.github.io/FreeJot-Updates/install.html)。完整 0.2.4 安装包包含程序和两个模型，约 5.37 GB。直接从首页下载安装助手和全部三个分卷，按指南校验、合并和安装，不必先装旧版。四个附件均在本公开仓库的 v0.2.4 Release，可直接下载，无需登录或源码仓库权限。安装后在应用内检查更新到当前版本 **0.4.40**。
+先读 [完整安装指南](https://yinsn.github.io/FreeJot-Updates/INSTALL.md) 或 [网页版](https://yinsn.github.io/FreeJot-Updates/install.html)。完整 0.2.4 安装包包含程序和两个模型，约 5.37 GB。直接从首页下载安装助手和全部三个分卷，按指南校验、合并和安装，不必先装旧版。四个附件均在本公开仓库的 v0.2.4 Release，可直接下载，无需登录或源码仓库权限。安装后在应用内检查更新到当前版本 **0.4.41**。
 
 agent 入口：[llms.txt](https://yinsn.github.io/FreeJot-Updates/llms.txt) · [install.json](https://yinsn.github.io/FreeJot-Updates/install.json)。文档有分卷、完整 ZIP、全部模型和应用签名的验证方法，包括 `tokenizer.json` 缺失处理。只有系统权限确认且实际听写成功，才能报告安装可用。
 
 ## 已有完整离线版
 
-使用公开的轻量更新包，复用本机模型。0.2.1 及更早版本需手动升级一次；完整 0.2.0 可直接升级到 0.4.40，无需逐版安装。0.2.2 及以后可在「设置 → 关于释手 → 检查更新」完成后续升级。
+使用公开的轻量更新包，复用本机模型。0.2.1 及更早版本需手动升级一次；完整 0.2.0 可直接升级到 0.4.41，无需逐版安装。0.2.2 及以后可在「设置 → 关于释手 → 检查更新」完成后续升级。
 
 「运行时固定系统麦克风」默认关闭，每台 Mac 单独开启。当前版本在自动模式下也支持蓝牙与 Bluetooth LE 外接输入；如需始终使用某个独立话筒，可手动指定并开启固定。蓝牙同样遵循「保护第一个字」开关。
 
@@ -28,9 +28,11 @@ agent 入口：[llms.txt](https://yinsn.github.io/FreeJot-Updates/llms.txt) · [
 
 0.2.14 加强确认问句保护：智能整理必须保留“是吧、对吧、好吗、好么”和“吗、吧”等表达；若模型删除、增加或替换受保护表达，则回退到原文并执行基础清理。校验不依赖逗号或问号，也检查重复出现的确认表达。
 
-0.4.40 的新暗号默认「随处可用」。听写在长指令前后按需补逗号，释手输入法连打或分步上屏都会消去重复的「使用 / 用」。在「设置 → 暗号展开 → 跨机器同步」开启同步后，使用同一 iCloud Drive 或共享文件夹的 Mac 会合并暗号，听写与运行中的输入法随即生效。[0.4.40 更新说明](RELEASE-0.4.40.md)
+0.4.41 修复了 macOS 26 上候选框首选词变成浅灰底白字的问题。选中词恢复系统强调色高亮，候选栏保留毛玻璃底板。[0.4.41 更新说明](RELEASE-0.4.41.md)
 
-构建号 `20261208-040147`（UTC），更新包 `73721136` 字节，SHA-256 为 `2395b00f1afae96192d22812ed15aaf3ff997518aa485dea13933b5aba4e9f36`。[下载轻量更新包](https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.40/FreeJot-Update-0.4.40-AppleSilicon.zip)
+构建号 `20261209-081848`（UTC），更新包 `73727451` 字节，SHA-256 为 `2620659b83b583a918b82d8d5c05c6d5d2be831eb25194f321443a9ac764c477`。[下载轻量更新包](https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.41/FreeJot-Update-0.4.41-AppleSilicon.zip)
+
+0.4.40 的新暗号默认「随处可用」。听写在长指令前后按需补逗号，释手输入法连打或分步上屏都会消去重复的「使用 / 用」。在「设置 → 暗号展开 → 跨机器同步」开启同步后，使用同一 iCloud Drive 或共享文件夹的 Mac 会合并暗号，听写与运行中的输入法随即生效。[0.4.40 更新说明](RELEASE-0.4.40.md)
 
 0.4.39 的语音听写与释手输入法共用「设置 → 暗号展开」里的规则。说出暗号或键入完整拼音、纯英文暗号，即可输入长指令、邮箱或常用短语。可选择「独立口令」或「随处替换」，在页面里试好效果，保存后两端立即生效。[0.4.39 更新说明](RELEASE-0.4.39.md)
 
