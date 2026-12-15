@@ -56,14 +56,14 @@
     "requiresAuthorizedGitHubAccount": false,
     "containsModels": false,
     "requiresCompleteOfflineApp": true,
-    "afterFreshInstall": "Install the complete 0.2.4 package, then use the in-app update check to upgrade to the current 0.4.46 release. The update reuses the installed models; no manual bridge is required.",
-    "version": "0.4.46",
-    "buildID": "20261215-063501",
+    "afterFreshInstall": "Install the complete 0.2.4 package, then use the in-app update check to upgrade to the current 0.4.47 release. The update reuses the installed models; no manual bridge is required.",
+    "version": "0.4.47",
+    "buildID": "20261215-075620",
     "asset": {
-      "name": "FreeJot-Update-0.4.46-AppleSilicon.zip",
-      "bytes": 76353800,
-      "sha256": "71d6bd335c2c9830baae2a9e3663b1b87c658a534e4dc162e23311fb71b4bf7e",
-      "url": "https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.46/FreeJot-Update-0.4.46-AppleSilicon.zip"
+      "name": "FreeJot-Update-0.4.47-AppleSilicon.zip",
+      "bytes": 76383164,
+      "sha256": "385432062e25c38a67d50ba5102b2dee7f6616019882e4a613ae55232a57ca35",
+      "url": "https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.47/FreeJot-Update-0.4.47-AppleSilicon.zip"
     }
   },
   "verification": {
