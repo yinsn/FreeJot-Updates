@@ -6,13 +6,13 @@ Agent 安装主页：https://yinsn.github.io/FreeJot-Updates/
 
 ## 新 Mac 首次安装
 
-先读 [完整安装指南](https://yinsn.github.io/FreeJot-Updates/INSTALL.md) 或 [网页版](https://yinsn.github.io/FreeJot-Updates/install.html)。完整 0.2.4 安装包包含程序和两个模型，约 5.37 GB。直接从首页下载安装助手和全部三个分卷，按指南校验、合并和安装，不必先装旧版。四个附件均在本公开仓库的 v0.2.4 Release，可直接下载，无需登录或源码仓库权限。安装后在应用内检查更新到当前版本 **0.4.44**。
+先读 [完整安装指南](https://yinsn.github.io/FreeJot-Updates/INSTALL.md) 或 [网页版](https://yinsn.github.io/FreeJot-Updates/install.html)。完整 0.2.4 安装包包含程序和两个模型，约 5.37 GB。直接从首页下载安装助手和全部三个分卷，按指南校验、合并和安装，不必先装旧版。四个附件均在本公开仓库的 v0.2.4 Release，可直接下载，无需登录或源码仓库权限。安装后在应用内检查更新到当前版本 **0.4.45**。
 
 agent 入口：[llms.txt](https://yinsn.github.io/FreeJot-Updates/llms.txt) · [install.json](https://yinsn.github.io/FreeJot-Updates/install.json)。文档有分卷、完整 ZIP、全部模型和应用签名的验证方法，包括 `tokenizer.json` 缺失处理。只有系统权限确认且实际听写成功，才能报告安装可用。
 
 ## 已有完整离线版
 
-使用公开的轻量更新包，复用本机模型。0.2.1 及更早版本需手动升级一次；完整 0.2.0 可直接升级到 0.4.44，无需逐版安装。0.2.2 及以后可在「设置 → 关于释手 → 检查更新」完成后续升级。
+使用公开的轻量更新包，复用本机模型。0.2.1 及更早版本需手动升级一次；完整 0.2.0 可直接升级到 0.4.45，无需逐版安装。0.2.2 及以后可在「设置 → 关于释手 → 检查更新」完成后续升级。
 
 「运行时固定系统麦克风」默认关闭，每台 Mac 单独开启。当前版本在自动模式下也支持蓝牙与 Bluetooth LE 外接输入；如需始终使用某个独立话筒，可手动指定并开启固定。蓝牙同样遵循「保护第一个字」开关。
 
@@ -28,9 +28,11 @@ agent 入口：[llms.txt](https://yinsn.github.io/FreeJot-Updates/llms.txt) · [
 
 0.2.14 加强确认问句保护：智能整理必须保留“是吧、对吧、好吗、好么”和“吗、吧”等表达；若模型删除、增加或替换受保护表达，则回退到原文并执行基础清理。校验不依赖逗号或问号，也检查重复出现的确认表达。
 
-0.4.44 解除常驻随口说确认上屏的本机输入框检测锁并将焦点联动保护默认关闭（从 0.4.43 升级自动迁移），支持 UU 远程、Chrome Remote Desktop、系统屏幕共享等客户端与网页远控（含全屏无锚点与残留按钮焦点），通过剪贴板同步等待与底层 HID 键盘通道稳定穿透粘贴与发送回车。[0.4.44 更新说明](RELEASE-0.4.44.md)
+0.4.45 让常驻随口说的悬浮草稿在超时消散、取消、撤回清空及上屏发送后于 `70` 毫秒内极速收起且首帧鼠标穿透，不再弹出遮挡屏幕的结束提示气泡；同时新增常驻模式设置跨 Mac 自动同步（共用个人词典所选 iCloud Drive / 共享文件夹同步消散时间、停顿门控、口令与各应用发送键并即时热生效，每台 Mac 的听写方式与监听开关严格保留在本机独立控制）。[0.4.45 更新说明](RELEASE-0.4.45.md)
 
-构建号 `20261215-032312`（UTC），更新包 `75679864` 字节，SHA-256 为 `88535538d9ec869242ae51eed04a957679ee705ebb1a1a910c509f7bb0889e02`。[下载轻量更新包](https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.44/FreeJot-Update-0.4.44-AppleSilicon.zip)
+构建号 `20261215-042028`（UTC），更新包 `75833241` 字节，SHA-256 为 `6df282dc8b03ff219297a23b08cae73bdd81bb2e7ebab2fb07f9dae08889f7bb`。[下载轻量更新包](https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.45/FreeJot-Update-0.4.45-AppleSilicon.zip)
+
+0.4.44 解除常驻随口说确认上屏的本机输入框检测锁并将焦点联动保护默认关闭（从 0.4.43 升级自动迁移），支持 UU 远程、Chrome Remote Desktop、系统屏幕共享等客户端与网页远控（含全屏无锚点与残留按钮焦点），通过剪贴板同步等待与底层 HID 键盘通道稳定穿透粘贴与发送回车。[0.4.44 更新说明](RELEASE-0.4.44.md)
 
 0.4.43 新增免踏板「常驻随口说」模式：内存低功耗人声切句，文字先入屏幕底部非抢焦点液态玻璃草稿胶囊，说「发送」「上屏」或单按右 ⌘ 落字，支持声学停顿门控防误触、按应用配置 `Return` / `⌘Return` 发送键与焦点联动保护，并优化中文拼音长按防重复。[0.4.43 更新说明](RELEASE-0.4.43.md)
 
