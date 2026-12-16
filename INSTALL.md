@@ -2,7 +2,7 @@
 
 供安装 agent 执行。核验日期：2026-12-06。系统要求：Apple Silicon（M 系列）Mac、macOS 14 或更新版本。首次准备至少留出 20 GB 可用空间；应用和两个模型约占 6.4 GB。运行和离线安装只需 Mac 自带工具，无需 Python、Xcode 或 API Key。
 
-**直接安装包含全部模型的完整离线版 0.2.4，无需 GitHub 账号，也无需先装旧版。** 按下方清单下载安装助手和全部三个分卷，合计约 5.37 GB。约 70 MB 的 `FreeJot-Update-*.zip` 用于已有完整离线版的升级，不能单独完成首次安装。完整包已带齐 tokenizer 和两个模型。安装后按第 6 节在应用内更新到当前版本 **0.4.51**。
+**直接安装包含全部模型的完整离线版 0.2.4，无需 GitHub 账号，也无需先装旧版。** 按下方清单下载安装助手和全部三个分卷，合计约 5.37 GB。约 70 MB 的 `FreeJot-Update-*.zip` 用于已有完整离线版的升级，不能单独完成首次安装。完整包已带齐 tokenizer 和两个模型。安装后按第 6 节在应用内更新到当前版本 **0.4.52**。
 
 - [Agent 安装主页](https://yinsn.github.io/FreeJot-Updates/)
 - [安装清单（精确文件名、大小、SHA256、路径）](https://yinsn.github.io/FreeJot-Updates/install.json)
@@ -154,10 +154,10 @@ fi
 
 **从 0.4.36 及更早版本升级时**，旧版可能在词库同步收尾时卡在退出阶段。若更新器提示「等待释手退出超时」且旧版仍在运行，请在听写结束后退出释手，再按下方步骤使用轻量包手动升级。
 
-**原来已装完整 0.2.0 / 0.2.1：**这些旧版没有应用内更新入口，按下面步骤手动升级一次，可直接到 0.4.51，无需逐版安装。
+**原来已装完整 0.2.0 / 0.2.1：**这些旧版没有应用内更新入口，按下面步骤手动升级一次，可直接到 0.4.52，无需逐版安装。
 
 1. 从公开更新源下载更新包。agent 应先读取 `app-update.json`，选取与 `tag_name` 版本一致的唯一 `FreeJot-Update-X.Y.Z-AppleSilicon.zip` 附件，按其中的 `size` 与 `digest` 校验。拒绝未发布、预发布或不匹配的附件；不要仅以 `releases/latest` 推测包名。
-2. 当前正式包共 `76932525` 字节，SHA-256 为 `1564e67ed568e8b934db173ff1feca7a18f6c6b3d0281fd49be223306912b348`。若更新源已提供更高版本，请核对该版本的大小与摘要。[下载 FreeJot-Update-0.4.51-AppleSilicon.zip](https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.51/FreeJot-Update-0.4.51-AppleSilicon.zip)
+2. 当前正式包共 `76934262` 字节，SHA-256 为 `3ac55c882682d7367133c214bfdb2efe43fe4f457e0b023d7f359aac73b693f1`。若更新源已提供更高版本，请核对该版本的大小与摘要。[下载 FreeJot-Update-0.4.52-AppleSilicon.zip](https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.52/FreeJot-Update-0.4.52-AppleSilicon.zip)
 3. 用 `ditto -x -k` 解压到新的更新文件夹，退出所有释手实例。不要强制终止正在听写的应用。
 4. 打开解压出的 `FreeJotUpdater.app（释手更新器）`，选择刚才安装且校验通过的完整 `FreeJot.app`，点「开始更新」。建议安装卷预留约 7 GB。更新器会复用模型，核验并重建完整应用，再替换旧版，保留旧应用备份。
 5. 完成后打开安装目录中的新版，在「设置 → 关于释手」核对版本与构建号，并重跑第 5 节校验。版本 0.2.2 及以后可直接「检查更新 → 下载并更新」。
