@@ -8,9 +8,9 @@
 - [Latest update feed](https://yinsn.github.io/FreeJot-Updates/app-update.json): Program updates only; requires an existing complete offline app.
 - [Read-only installation verification](https://yinsn.github.io/FreeJot-Updates/verify-install.sh): macOS built-in tools; requires adjacent model-sha256.txt.
 
-Fresh installation uses the complete offline 0.2.4 package: download the preparation helper plus all three parts from the public yinsn/FreeJot-Updates v0.2.4 Release. The complete download is about 5.37 GB. All exact URLs, sizes and hashes are in install.json. No GitHub account, token, private repository access or older installation is required. Use macOS built-in curl and ditto as documented. The helper verifies and reconstructs the complete signed app with both models. After installation, use the in-app update check to upgrade to the current 0.4.57 release, reusing the installed models.
+Fresh installation uses the complete offline 0.2.4 package: download the preparation helper plus all three parts from the public yinsn/FreeJot-Updates v0.2.4 Release. The complete download is about 5.37 GB. All exact URLs, sizes and hashes are in install.json. No GitHub account, token, private repository access or older installation is required. Use macOS built-in curl and ditto as documented. The helper verifies and reconstructs the complete signed app with both models. After installation, use the in-app update check to upgrade to the current 0.4.58 release, reusing the installed models.
 
-Current program update 0.4.57, build `20261217-143027` (UTC), is 77640219 bytes. SHA-256 is `214bdf9d75387367c7be2bfdd022dcacce5c2f9fd90d6e29f7dde91bc77dbb42`. [Download the Apple Silicon update](https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.57/FreeJot-Update-0.4.57-AppleSilicon.zip)
+Current program update 0.4.58, build `20261217-163442` (UTC), is 77670510 bytes. SHA-256 is `ea3309ef411f4fc7fe0bc2cf2afd9283a238321e837939e0daec0bf227ea1d65`. [Download the Apple Silicon update](https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.58/FreeJot-Update-0.4.58-AppleSilicon.zip)
 
 A FreeJot-Update-*.zip of roughly 70 MB has no models and cannot install the product alone. On download errors, check current public links and connectivity; do not request credentials or fall back to a source ZIP or update package.
 
