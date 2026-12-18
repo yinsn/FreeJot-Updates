@@ -6,13 +6,13 @@ Agent 安装主页：https://yinsn.github.io/FreeJot-Updates/
 
 ## 新 Mac 首次安装
 
-先读 [完整安装指南](https://yinsn.github.io/FreeJot-Updates/INSTALL.md) 或 [网页版](https://yinsn.github.io/FreeJot-Updates/install.html)。完整 0.2.4 安装包包含程序和两个模型，约 5.37 GB。直接从首页下载安装助手和全部三个分卷，按指南校验、合并和安装，不必先装旧版。四个附件均在本公开仓库的 v0.2.4 Release，可直接下载，无需登录或源码仓库权限。安装后在应用内检查更新到当前版本 **0.4.70**。
+先读 [完整安装指南](https://yinsn.github.io/FreeJot-Updates/INSTALL.md) 或 [网页版](https://yinsn.github.io/FreeJot-Updates/install.html)。完整 0.2.4 安装包包含程序和两个模型，约 5.37 GB。直接从首页下载安装助手和全部三个分卷，按指南校验、合并和安装，不必先装旧版。四个附件均在本公开仓库的 v0.2.4 Release，可直接下载，无需登录或源码仓库权限。安装后在应用内检查更新到当前版本 **0.4.71**。
 
 agent 入口：[llms.txt](https://yinsn.github.io/FreeJot-Updates/llms.txt) · [install.json](https://yinsn.github.io/FreeJot-Updates/install.json)。文档有分卷、完整 ZIP、全部模型和应用签名的验证方法，包括 `tokenizer.json` 缺失处理。只有系统权限确认且实际听写成功，才能报告安装可用。
 
 ## 已有完整离线版
 
-使用公开的轻量更新包，复用本机模型。0.2.1 及更早版本需手动升级一次；完整 0.2.0 可直接升级到 0.4.70，无需逐版安装。0.2.2 及以后可在「设置 → 关于释手 → 检查更新」完成后续升级。
+使用公开的轻量更新包，复用本机模型。0.2.1 及更早版本需手动升级一次；完整 0.2.0 可直接升级到 0.4.71，无需逐版安装。0.2.2 及以后可在「设置 → 关于释手 → 检查更新」完成后续升级。
 
 「运行时固定系统麦克风」默认关闭，每台 Mac 单独开启。当前版本在自动模式下也支持蓝牙与 Bluetooth LE 外接输入；如需始终使用某个独立话筒，可手动指定并开启固定。蓝牙同样遵循「保护第一个字」开关。
 
@@ -28,9 +28,11 @@ agent 入口：[llms.txt](https://yinsn.github.io/FreeJot-Updates/llms.txt) · [
 
 0.2.14 加强确认问句保护：智能整理必须保留“是吧、对吧、好吗、好么”和“吗、吧”等表达；若模型删除、增加或替换受保护表达，则回退到原文并执行基础清理。校验不依赖逗号或问号，也检查重复出现的确认表达。
 
-0.4.70 支持直接总结多栏窗口。说「总结当前页面」即可，无需先框选。其他会话预览、评论和未发送的草稿也可能进入本机总结。只想总结一段时，先选中它。[0.4.70 更新说明](RELEASE-0.4.70.md)
+0.4.71 新增空闲预读。开启后，释手会在常驻监听空闲时识别当前窗口中稳定的区域，只更新变化部分，提前在本机生成摘要。说「总结当前页面」时核对画面后展示。预读默认关闭，听写优先。[0.4.71 更新说明](RELEASE-0.4.71.md)
 
-构建号 `20261218-165748`（UTC），更新包 `79564898` 字节，SHA-256 为 `45cc586691b7ae694f16fd8b712a04fdedaa5b07be3f12e65bd5bebd70cada30`。[下载轻量更新包](https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.70/FreeJot-Update-0.4.70-AppleSilicon.zip)
+构建号 `20261218-175638`（UTC），更新包 `79609494` 字节，SHA-256 为 `a829d2fee25f233afa912590d766ed130b5cc17e13963cb26077898c1489870d`。[下载轻量更新包](https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.71/FreeJot-Update-0.4.71-AppleSilicon.zip)
+
+0.4.70 支持直接总结多栏窗口。说「总结当前页面」即可，无需先框选。其他会话预览、评论和未发送的草稿也可能进入本机总结。只想总结一段时，先选中它。[0.4.70 更新说明](RELEASE-0.4.70.md)
 
 0.4.69 新增屏幕理解 V2。开启后可说「总结当前页面」「选中内容总结一下」或「看看这个报错」。独立浮窗显示本机生成的要点，开口听写时优先处理语音。功能默认关闭，按设备单独授权。[0.4.69 更新说明](RELEASE-0.4.69.md)
 
