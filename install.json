@@ -56,14 +56,14 @@
     "requiresAuthorizedGitHubAccount": false,
     "containsModels": false,
     "requiresCompleteOfflineApp": true,
-    "afterFreshInstall": "Install the complete 0.2.4 package, then use the in-app update check to upgrade to the current 0.4.63 release. The update reuses the installed models; no manual bridge is required.",
-    "version": "0.4.63",
-    "buildID": "20261218-131554",
+    "afterFreshInstall": "Install the complete 0.2.4 package, then use the in-app update check to upgrade to the current 0.4.64 release. The update reuses the installed models; no manual bridge is required.",
+    "version": "0.4.64",
+    "buildID": "20261218-134529",
     "asset": {
-      "name": "FreeJot-Update-0.4.63-AppleSilicon.zip",
-      "bytes": 78920376,
-      "sha256": "2ebcdc486599aab1d5f88589f5685cac046a379b0c7261454f11509503ccb708",
-      "url": "https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.63/FreeJot-Update-0.4.63-AppleSilicon.zip"
+      "name": "FreeJot-Update-0.4.64-AppleSilicon.zip",
+      "bytes": 78954380,
+      "sha256": "bcfc7eecc638fd578b9bc62ce0dff045795b5a9e2a1e408803f29e94a833b553",
+      "url": "https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.64/FreeJot-Update-0.4.64-AppleSilicon.zip"
     }
   },
   "verification": {
@@ -87,7 +87,7 @@
     "rewriteBackend": "off",
     "rewriteModeLabel": "规则整理",
     "localVisionEnabled": false,
-    "localVision": "Opt in on each Mac. Screen recording is necessary for local visual lookup only. System OCR is available without extra weights. Qwen3-VL-2B is optional, installed separately and never downloaded automatically.",
+    "localVision": "Opt in on each Mac. Screen recording is necessary for visual lookup only. An on-device preview of the foreground window and local crops may be used to find controls without the pointer. System OCR is available without extra weights. Qwen3-VL-2B is optional, installed separately and never downloaded automatically.",
     "microphoneStandbyEnabled": true,
     "animateProcessingWithReducedMotion": true,
     "microphoneDeviceUID": "",
