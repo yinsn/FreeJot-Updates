@@ -6,13 +6,13 @@ Agent 安装主页：https://yinsn.github.io/FreeJot-Updates/
 
 ## 新 Mac 首次安装
 
-先读 [完整安装指南](https://yinsn.github.io/FreeJot-Updates/INSTALL.md) 或 [网页版](https://yinsn.github.io/FreeJot-Updates/install.html)。完整 0.2.4 安装包包含程序和两个模型，约 5.37 GB。直接从首页下载安装助手和全部三个分卷，按指南校验、合并和安装，不必先装旧版。四个附件均在本公开仓库的 v0.2.4 Release，可直接下载，无需登录或源码仓库权限。安装后在应用内检查更新到当前版本 **0.4.65**。
+先读 [完整安装指南](https://yinsn.github.io/FreeJot-Updates/INSTALL.md) 或 [网页版](https://yinsn.github.io/FreeJot-Updates/install.html)。完整 0.2.4 安装包包含程序和两个模型，约 5.37 GB。直接从首页下载安装助手和全部三个分卷，按指南校验、合并和安装，不必先装旧版。四个附件均在本公开仓库的 v0.2.4 Release，可直接下载，无需登录或源码仓库权限。安装后在应用内检查更新到当前版本 **0.4.66**。
 
 agent 入口：[llms.txt](https://yinsn.github.io/FreeJot-Updates/llms.txt) · [install.json](https://yinsn.github.io/FreeJot-Updates/install.json)。文档有分卷、完整 ZIP、全部模型和应用签名的验证方法，包括 `tokenizer.json` 缺失处理。只有系统权限确认且实际听写成功，才能报告安装可用。
 
 ## 已有完整离线版
 
-使用公开的轻量更新包，复用本机模型。0.2.1 及更早版本需手动升级一次；完整 0.2.0 可直接升级到 0.4.65，无需逐版安装。0.2.2 及以后可在「设置 → 关于释手 → 检查更新」完成后续升级。
+使用公开的轻量更新包，复用本机模型。0.2.1 及更早版本需手动升级一次；完整 0.2.0 可直接升级到 0.4.66，无需逐版安装。0.2.2 及以后可在「设置 → 关于释手 → 检查更新」完成后续升级。
 
 「运行时固定系统麦克风」默认关闭，每台 Mac 单独开启。当前版本在自动模式下也支持蓝牙与 Bluetooth LE 外接输入；如需始终使用某个独立话筒，可手动指定并开启固定。蓝牙同样遵循「保护第一个字」开关。
 
@@ -28,9 +28,11 @@ agent 入口：[llms.txt](https://yinsn.github.io/FreeJot-Updates/llms.txt) · [
 
 0.2.14 加强确认问句保护：智能整理必须保留“是吧、对吧、好吗、好么”和“吗、吧”等表达；若模型删除、增加或替换受保护表达，则回退到原文并执行基础清理。校验不依赖逗号或问号，也检查重复出现的确认表达。
 
-0.4.65 支持「点击菜单栏的控制中心」「打开 Wi-Fi」「帮我断一下网」。关闭正在使用的 Wi-Fi 时，需要在提示后单独说「确认关闭」，也可说「取消」。[0.4.65 更新说明](RELEASE-0.4.65.md)
+0.4.66 可按名称、拼音或首字母启动本机应用，同名时按编号选择。也支持「现在的音量是多少」「音量调到百分之三十」「再小一点」「静音」和「恢复声音」。音量调节只作用于当前系统输出。[0.4.66 更新说明](RELEASE-0.4.66.md)
 
-构建号 `20261218-140300`（UTC），更新包 `79007722` 字节，SHA-256 为 `638fda0d38ed9eadb2924156137333ed2c927206e0a424ca2835d0e4afbc0ffc`。[下载轻量更新包](https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.65/FreeJot-Update-0.4.65-AppleSilicon.zip)
+构建号 `20261218-142809`（UTC），更新包 `79099870` 字节，SHA-256 为 `177d9958d9014c905503deab030c6782b7238b180350f976fc667226d6b910d5`。[下载轻量更新包](https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.66/FreeJot-Update-0.4.66-AppleSilicon.zip)
+
+0.4.65 支持「点击菜单栏的控制中心」「打开 Wi-Fi」「帮我断一下网」。关闭正在使用的 Wi-Fi 时，需要在提示后单独说「确认关闭」，也可说「取消」。[0.4.65 更新说明](RELEASE-0.4.65.md)
 
 0.4.64 按前台窗口布局查找控件，无需先移动鼠标。在微信主窗口说「点击我的头像」，释手会核对当前账号入口。大窗口连续点击时也可重新查找另一侧的控件。[0.4.64 更新说明](RELEASE-0.4.64.md)
 
