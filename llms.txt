@@ -8,11 +8,13 @@
 - [Latest update feed](https://yinsn.github.io/FreeJot-Updates/app-update.json): Program updates only; requires an existing complete offline app.
 - [Read-only installation verification](https://yinsn.github.io/FreeJot-Updates/verify-install.sh): macOS built-in tools; requires adjacent model-sha256.txt.
 
-Fresh installation uses the complete offline 0.2.4 package: download the preparation helper plus all three parts from the public yinsn/FreeJot-Updates v0.2.4 Release. The complete download is about 5.37 GB. All exact URLs, sizes and hashes are in install.json. No GitHub account, token, private repository access or older installation is required. Use macOS built-in curl and ditto as documented. The helper verifies and reconstructs the complete signed app with both models. After installation, use the in-app update check to upgrade to the current 0.4.61 release, reusing the installed models.
+Fresh installation uses the complete offline 0.2.4 package: download the preparation helper plus all three parts from the public yinsn/FreeJot-Updates v0.2.4 Release. The complete download is about 5.37 GB. All exact URLs, sizes and hashes are in install.json. No GitHub account, token, private repository access or older installation is required. Use macOS built-in curl and ditto as documented. The helper verifies and reconstructs the complete signed app with both models. After installation, use the in-app update check to upgrade to the current 0.4.62 release, reusing the installed models.
 
-Current program update 0.4.61, build `20261218-102739` (UTC), is 77844820 bytes. SHA-256 is `97897bd199617139a6d3da70b06b91f14f5ea4dbf8d0f24f6e633799f21a6c32`. [Download the Apple Silicon update](https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.61/FreeJot-Update-0.4.61-AppleSilicon.zip)
+Current program update 0.4.62, build `20261218-130042` (UTC), is 78916992 bytes. SHA-256 is `e2e578a62e5e23eb67cf885babbed6a69067870f223056062d4733a5a44d7497`. [Download the Apple Silicon update](https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.62/FreeJot-Update-0.4.62-AppleSilicon.zip)
 
-A FreeJot-Update-*.zip of roughly 70 MB has no models and cannot install the product alone. On download errors, check current public links and connectivity; do not request credentials or fall back to a source ZIP or update package.
+Local visual lookup is optional and off by default. It needs screen recording permission on the current Mac. The base installer and the update do not include the optional Qwen3-VL-2B model. See the [0.4.62 setup notes](https://yinsn.github.io/FreeJot-Updates/RELEASE-0.4.62.md) for model placement and verification.
+
+A FreeJot-Update-*.zip of roughly 80 MB has no models and cannot install the product alone. On download errors, check current public links and connectivity; do not request credentials or fall back to a source ZIP or update package.
 
 FreeJotInput-X.Y.Z-AppleSilicon.zip is an optional standalone input method for manual installation. FreeJot.app includes the input method and the freejot-lexicon helper. After an in-app update, FreeJot can install the input method automatically. First-time users still need to add it in System Settings.
 

@@ -56,14 +56,14 @@
     "requiresAuthorizedGitHubAccount": false,
     "containsModels": false,
     "requiresCompleteOfflineApp": true,
-    "afterFreshInstall": "Install the complete 0.2.4 package, then use the in-app update check to upgrade to the current 0.4.61 release. The update reuses the installed models; no manual bridge is required.",
-    "version": "0.4.61",
-    "buildID": "20261218-102739",
+    "afterFreshInstall": "Install the complete 0.2.4 package, then use the in-app update check to upgrade to the current 0.4.62 release. The update reuses the installed models; no manual bridge is required.",
+    "version": "0.4.62",
+    "buildID": "20261218-130042",
     "asset": {
-      "name": "FreeJot-Update-0.4.61-AppleSilicon.zip",
-      "bytes": 77844820,
-      "sha256": "97897bd199617139a6d3da70b06b91f14f5ea4dbf8d0f24f6e633799f21a6c32",
-      "url": "https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.61/FreeJot-Update-0.4.61-AppleSilicon.zip"
+      "name": "FreeJot-Update-0.4.62-AppleSilicon.zip",
+      "bytes": 78916992,
+      "sha256": "e2e578a62e5e23eb67cf885babbed6a69067870f223056062d4733a5a44d7497",
+      "url": "https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.62/FreeJot-Update-0.4.62-AppleSilicon.zip"
     }
   },
   "verification": {
@@ -86,6 +86,8 @@
     "appliesWhen": "The corresponding preference has not been explicitly saved. Preserve existing saved choices.",
     "rewriteBackend": "off",
     "rewriteModeLabel": "规则整理",
+    "localVisionEnabled": false,
+    "localVision": "Opt in on each Mac. Screen recording is necessary for local visual lookup only. System OCR is available without extra weights. Qwen3-VL-2B is optional, installed separately and never downloaded automatically.",
     "microphoneStandbyEnabled": true,
     "animateProcessingWithReducedMotion": true,
     "microphoneDeviceUID": "",
