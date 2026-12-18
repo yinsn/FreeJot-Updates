@@ -56,14 +56,14 @@
     "requiresAuthorizedGitHubAccount": false,
     "containsModels": false,
     "requiresCompleteOfflineApp": true,
-    "afterFreshInstall": "Install the complete 0.2.4 package, then use the in-app update check to upgrade to the current 0.4.68 release. The update reuses the installed models; no manual bridge is required.",
-    "version": "0.4.68",
-    "buildID": "20261218-145716",
+    "afterFreshInstall": "Install the complete 0.2.4 package, then use the in-app update check to upgrade to the current 0.4.69 release. The update reuses the installed models; no manual bridge is required.",
+    "version": "0.4.69",
+    "buildID": "20261218-163653",
     "asset": {
-      "name": "FreeJot-Update-0.4.68-AppleSilicon.zip",
-      "bytes": 79123888,
-      "sha256": "c7a91570490af2275a0272b95e175ee7ef9ae68f6edc8ef18d671aa13dc90aba",
-      "url": "https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.68/FreeJot-Update-0.4.68-AppleSilicon.zip"
+      "name": "FreeJot-Update-0.4.69-AppleSilicon.zip",
+      "bytes": 79568051,
+      "sha256": "3a0255602f5f15e984ba5e19243887603e2f010b4db995215e82014c0b21b919",
+      "url": "https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.69/FreeJot-Update-0.4.69-AppleSilicon.zip"
     }
   },
   "verification": {
@@ -86,8 +86,10 @@
     "appliesWhen": "The corresponding preference has not been explicitly saved. Preserve existing saved choices.",
     "rewriteBackend": "off",
     "rewriteModeLabel": "规则整理",
+    "screenUnderstandingEnabled": false,
+    "screenUnderstanding": "Opt in separately on each Mac. Read selected or visible text on request using Accessibility. Layout checks and OCR require screen recording. Below 16 GB use selected text only. Summaries use the existing local Qwen3-4B rewrite model without automatic downloads. Preserve existing choices and app lists.",
     "localVisionEnabled": false,
-    "localVision": "Opt in on each Mac. Screen recording is necessary for visual lookup only. An on-device preview of the foreground window and local crops may be used to find controls without the pointer. System OCR is available without extra weights. Qwen3-VL-2B is optional, installed separately and never downloaded automatically.",
+    "localVision": "Opt in on each Mac. Visual lookup requires screen recording permission. An on-device preview of the foreground window and local crops may be used to find controls without the pointer. System OCR is available without extra weights. Qwen3-VL-2B is optional, installed separately and never downloaded automatically.",
     "microphoneStandbyEnabled": true,
     "animateProcessingWithReducedMotion": true,
     "microphoneDeviceUID": "",
