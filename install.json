@@ -56,14 +56,14 @@
     "requiresAuthorizedGitHubAccount": false,
     "containsModels": false,
     "requiresCompleteOfflineApp": true,
-    "afterFreshInstall": "Install the complete 0.2.4 package, then use the in-app update check to upgrade to the current 0.4.72 release. The update reuses the installed models; no manual bridge is required.",
-    "version": "0.4.72",
-    "buildID": "20261218-182403",
+    "afterFreshInstall": "Install the complete 0.2.4 package, then use the in-app update check to upgrade to the current 0.4.73 release. The update reuses the installed models; no manual bridge is required.",
+    "version": "0.4.73",
+    "buildID": "20261218-184944",
     "asset": {
-      "name": "FreeJot-Update-0.4.72-AppleSilicon.zip",
-      "bytes": 79652071,
-      "sha256": "da5b3ae48d6ad3507a20a9068f7d3c32b40f87ad5a997b553a9a1454a1d2bfcc",
-      "url": "https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.72/FreeJot-Update-0.4.72-AppleSilicon.zip"
+      "name": "FreeJot-Update-0.4.73-AppleSilicon.zip",
+      "bytes": 79658314,
+      "sha256": "9cae2eb6f102875a7e6808f8c18973526d95874e25b71644c75725131b0cb84e",
+      "url": "https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.73/FreeJot-Update-0.4.73-AppleSilicon.zip"
     }
   },
   "verification": {
@@ -88,7 +88,7 @@
     "rewriteModeLabel": "规则整理",
     "screenUnderstandingEnabled": false,
     "screenUnderstandingPrefetchEnabled": false,
-    "screenUnderstanding": "Opt in separately on each Mac. Read selected or visible text on request using Accessibility. On-demand OCR and idle prefetch require screen recording. Idle prefetch is separately disabled by default. Enable it only on explicit request on a Mac with at least 16 GB of memory. It samples the foreground window during idle ambient listening and prepares a local summary before a spoken request. With prefetch enabled, consecutive page summaries can reuse a verified in-memory result. The menu bar dot turns green when ready. Hit statistics reset on restart. No screenshots are saved. Without a selection, visible text from all columns may be included, including message previews and unsent drafts. Below 16 GB use selected text only. Summaries use the existing local Qwen3-4B rewrite model without automatic downloads. Preserve existing choices and app lists.",
+    "screenUnderstanding": "Opt in separately on each Mac. Read selected or visible text on request using Accessibility. On-demand OCR and idle prefetch require screen recording. Idle prefetch is separately disabled by default. Enable it only on explicit request on a Mac with at least 16 GB of memory. It samples the foreground window during idle ambient listening and prepares a local summary before a spoken request. With prefetch enabled, consecutive page summaries can reuse a verified in-memory result. For image-based reading, low-rate window sampling and position-aware comparison can skip repeated OCR of small status changes. The menu bar dot turns green when ready. The result panel shows elapsed time without a cache label. Hit statistics reset on restart. No screenshots are saved. Without a selection, visible text from all columns may be included, including message previews and unsent drafts. Below 16 GB use selected text only. Summaries use the existing local Qwen3-4B rewrite model without automatic downloads. Preserve existing choices and app lists.",
     "localVisionEnabled": false,
     "localVision": "Opt in on each Mac. Visual lookup requires screen recording permission. An on-device preview of the foreground window and local crops may be used to find controls without the pointer. System OCR is available without extra weights. Qwen3-VL-2B is optional, installed separately and never downloaded automatically.",
     "microphoneStandbyEnabled": true,
