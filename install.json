@@ -56,14 +56,14 @@
     "requiresAuthorizedGitHubAccount": false,
     "containsModels": false,
     "requiresCompleteOfflineApp": true,
-    "afterFreshInstall": "Install the complete 0.2.4 package, then use the in-app update check to upgrade to the current 0.4.79 release. The update reuses the installed models; no manual bridge is required.",
-    "version": "0.4.79",
-    "buildID": "20261219-084444",
+    "afterFreshInstall": "Install the complete 0.2.4 package, then use the in-app update check to upgrade to the current 0.4.80 release. The update reuses the installed models; no manual bridge is required.",
+    "version": "0.4.80",
+    "buildID": "20261219-110514",
     "asset": {
-      "name": "FreeJot-Update-0.4.79-AppleSilicon.zip",
-      "bytes": 80093412,
-      "sha256": "b3d42a5b17198ee352ca900b59162d23b2bbea0f35128921ccb4233d785f7b7e",
-      "url": "https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.79/FreeJot-Update-0.4.79-AppleSilicon.zip"
+      "name": "FreeJot-Update-0.4.80-AppleSilicon.zip",
+      "bytes": 80126160,
+      "sha256": "2928d92b26653ea7871b168c49d6d9666af61efa66b065ad6821bc025310bb7d",
+      "url": "https://github.com/yinsn/FreeJot-Updates/releases/download/v0.4.80/FreeJot-Update-0.4.80-AppleSilicon.zip"
     }
   },
   "verification": {
@@ -88,7 +88,7 @@
     "rewriteModeLabel": "规则整理",
     "screenUnderstandingEnabled": false,
     "screenUnderstandingPrefetchEnabled": false,
-    "screenUnderstanding": "Opt in separately on each Mac. Read selected or visible text on request using Accessibility. On-demand OCR and idle prefetch require screen recording. Idle prefetch is separately disabled by default. Enable it only on explicit request on a Mac with at least 16 GB of memory. It samples the foreground window during idle ambient listening and prepares a local summary before a spoken request. With prefetch enabled, consecutive page summaries can reuse a verified in-memory result. For image-based reading, low-rate window sampling and position-aware comparison can skip repeated OCR of small status changes. Idle generation starts on the first complete reading of a new page and yields to dictation. On supported Macs, unchanged prompt prefixes can be reused when a page changes. The green dot means a complete local model summary is ready for verification. Long documents and dense images may take more time. Page reading and prefetch use the visible document area, excluding identifiable title bars, browser tabs and address bars. Only verified completed summaries or streaming model output are shown. No preliminary page excerpts are displayed. Check important numbers against the original. Only completed summaries can be copied or pasted. Reuse up to four recent results in the same foreground window for up to 20 seconds. The panel hides timing information and closes after about 12.5 seconds of inactivity. Voice Actions settings manage local-only trigger mappings, including trusted AppleScript files, Shortcuts and Alfred workflows. Do not run destructive or external actions to verify installation. Hit statistics reset on restart. No screenshots are saved. Without a selection, visible text from all columns may be included, including message previews and unsent drafts. Below 16 GB use selected text only. Summaries use the existing local Qwen3-4B rewrite model without automatic downloads. Preserve existing choices and app lists.",
+    "screenUnderstanding": "Opt in separately on each Mac. Read selected or visible text on request using Accessibility. On-demand OCR and idle prefetch require screen recording. Idle prefetch is separately disabled by default. Enable it only on explicit request on a Mac with at least 16 GB of memory. It samples the foreground window during idle ambient listening and prepares a local summary before a spoken request. With prefetch enabled, consecutive page summaries can reuse a verified in-memory result. For image-based reading, low-rate window sampling and position-aware comparison can skip repeated OCR of small status changes. Idle generation starts on the first complete reading of a new page and yields to dictation. On supported Macs, unchanged prompt prefixes can be reused when a page changes. The green dot means a complete local model summary is ready for verification. In live in-place dictation, a verified 「总结当前页面」 request can show the full prepared summary during the pause. This early view is read-only until the normal speech endpoint. Continuing the sentence withdraws it without splitting dictation. Long documents and dense images may take more time. Page reading and prefetch use the visible document area, excluding identifiable title bars, browser tabs and address bars. Only verified completed summaries or streaming model output are shown. No preliminary page excerpts are displayed. Check important numbers against the original. Only completed summaries can be copied or pasted. Reuse up to four recent results in the same foreground window for up to 20 seconds. The panel hides timing information and closes after about 12.5 seconds of inactivity. Voice Actions settings manage local-only trigger mappings, including trusted AppleScript files, Shortcuts and Alfred workflows. Do not run destructive or external actions to verify installation. Hit statistics reset on restart. No screenshots are saved. Without a selection, visible text from all columns may be included, including message previews and unsent drafts. Below 16 GB use selected text only. Summaries use the existing local Qwen3-4B rewrite model without automatic downloads. Preserve existing choices and app lists.",
     "localVisionEnabled": false,
     "localVision": "Opt in on each Mac. Visual lookup requires screen recording permission. An on-device preview of the foreground window and local crops may be used to find controls without the pointer. System OCR is available without extra weights. Qwen3-VL-2B is optional, installed separately and never downloaded automatically.",
     "microphoneStandbyEnabled": true,
